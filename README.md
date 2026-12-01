@@ -1,6 +1,6 @@
 # 错置之境
 
-把不属于此处的物件放进安静而辽阔的场景，组成 110 幅竖屏超现实图像，含 10 幅寺院意象。
+把错位物件嵌入细节饱满的日常与自然场景，组成 210 幅竖屏超现实图像，荒诞而真实，含 10 幅寺院意象。
 
 [简体中文](README.zh-CN.md) · English
 
@@ -16,7 +16,7 @@ Scan the QR code to visit the live gallery.
 
 ## What's inside
 
-This collection contains 110 artworks. 110 portrait surreal scenes placing misplaced objects in quiet, expansive settings, including 10 temple scenes. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. Original images are stored in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
+This collection contains 210 artworks. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. User-provided originals are stored in `incoming/`, while AI-generated originals for this series are stored in `generated/`; Sharp creates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
 
 ## Run locally
 

@@ -14,6 +14,7 @@ import { ManifestSchema, type ImageManifest, type Manifest } from '../src/lib/sc
 
 const ROOT = path.resolve(new URL('..', import.meta.url).pathname);
 const INCOMING_DIR = path.join(ROOT, 'incoming');
+const GENERATED_DIR = path.join(ROOT, 'generated');
 const MEDIA_DIR = path.join(ROOT, 'public', 'media');
 const DATA_DIR = path.join(ROOT, 'src', 'data');
 
@@ -75,7 +76,7 @@ async function removeStaleMedia(desired: Set<string>): Promise<number> {
 function ensureNoUnsafeSource(source: string): void {
   const normalized = path.posix.normalize(source);
   if (normalized.startsWith('../') || normalized.startsWith('/') || normalized.includes('/../')) {
-    throw new Error(`图片 source 必须位于 incoming 内部: ${source}`);
+    throw new Error(`图片 source 必须位于 incoming 或 generated 内部: ${source}`);
   }
 }
 
@@ -87,14 +88,20 @@ async function main(): Promise<void> {
     quality: site.layout.quality,
   });
   const incomingFiles = await scanIncoming(INCOMING_DIR);
-  const incomingBySource = new Map(incomingFiles.map((file) => [file.relativePath, file]));
+  const generatedFiles = (await scanIncoming(GENERATED_DIR)).map((file) => ({
+    ...file,
+    relativePath: path.posix.join('generated', file.relativePath),
+  }));
+  const sourceFiles = [...incomingFiles, ...generatedFiles]
+    .sort((a, b) => a.relativePath.localeCompare(b.relativePath, 'en'));
+  const sourceByPath = new Map(sourceFiles.map((file) => [file.relativePath, file]));
   const metadataBySource = new Map(imagesConfig.images.map((image) => [image.source, image]));
   const missing: string[] = [];
   for (const configured of imagesConfig.images) {
     ensureNoUnsafeSource(configured.source);
-    if (!incomingBySource.has(configured.source)) missing.push(configured.source);
+    if (!sourceByPath.has(configured.source)) missing.push(configured.source);
   }
-  const unknown = incomingFiles.map((file) => file.relativePath).filter((source) => !metadataBySource.has(source));
+  const unknown = sourceFiles.map((file) => file.relativePath).filter((source) => !metadataBySource.has(source));
   if (missing.length || unknown.length) {
     const details = [
       missing.length ? `配置中找不到原图:\n- ${missing.join('\n- ')}` : '',
@@ -110,7 +117,7 @@ async function main(): Promise<void> {
   const outputImages: ImageManifest[] = [];
   let generated = 0;
   let skipped = 0;
-  for (const file of incomingFiles) {
+  for (const file of sourceFiles) {
     const metadata = metadataBySource.get(file.relativePath);
     if (!metadata) throw new Error(`缺少图片元数据: ${file.relativePath}`);
     const slug = metadata.slug ? sourceSlug(metadata.slug) : sourceSlug(file.relativePath);

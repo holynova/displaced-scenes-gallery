@@ -4,7 +4,7 @@ The source contract is intentionally small:
 
 - `content/site.yml` owns the site title/description, `features.download`, `features.share`, `layout.mode`, `layout.batchSize`, `layout.maxOutputBytes`, thumb/detail widths, output quality, and `analytics` provider toggle.
 - `content/collections.yml` owns unique lowercase collection IDs, display labels, descriptions, and ordering.
-- `content/images.yml` has one exact `source` path per file under `incoming/`, a known collection, and a non-empty `alt`; `caption` and `slug` are optional.
+- `content/images.yml` has one exact `source` path per file under `incoming/` or `generated/`, a known collection, and a non-empty `alt`; `caption` and `slug` are optional. Reserve `incoming/` for user-provided originals and `generated/` for AI-generated source images.
 - `incoming/` is never published. Supported source extensions are AVIF, GIF, JPEG, PNG, SVG, TIFF, and WebP.
 
 `npm run ingest` writes a versioned `src/data/manifest.json`. Each image includes `id`, `slug`, `source`, SHA-256 `sourceHash`, oriented width/height, source format, collection, alt, caption, a data URL placeholder, and `thumb`/`detail` AVIF/WebP/JPEG arrays. Each variant includes width, height, `/media/...` source, format, and bytes. Same-content files reuse canonical variant files and may carry `duplicateOf`.

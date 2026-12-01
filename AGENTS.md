@@ -2,7 +2,7 @@
 
 ## 不变量
 
-- `incoming/` 只放用户提供的原图；`content/` 只描述站点、栏目和图片元数据。
+- `incoming/` 只放用户提供的原图；`generated/` 只放本项目生成的 AI 原图；`content/` 只描述站点、栏目和图片元数据。
 - `public/media/`、`src/data/{manifest,site,collections,images}.json` 是 ingest 生成物，不手工编辑。
 - 每张线上图片都必须有稳定 `id`/`slug`、SHA-256 源 hash、原始尺寸、非空 alt、栏目和完整响应式变体。
 - Sharp 输出自动归一 EXIF 方向，并且不把 EXIF/IPTC/GPS 元数据带入线上派生文件；原图永远不复制到 `dist/`。
@@ -10,7 +10,7 @@
 
 ## 生成物边界
 
-执行 `pnpm run ingest` 扫描 `incoming/`，生成 `public/media/<slug>/` 和 `src/data/*.json`，并只清理这些目录中的陈旧派生文件。不要让脚本删除仓库其他路径。
+执行 `pnpm run ingest` 扫描 `incoming/` 与 `generated/`，生成 `public/media/<slug>/` 和 `src/data/*.json`，并只清理这些目录中的陈旧派生文件。不要让脚本删除仓库其他路径。
 
 ## 发布前强制检查
 

@@ -8,7 +8,7 @@
 【项目输入】
 - 仓库或本地项目目录：<仓库 URL 或当前目录>
 - 网站主题：<例如：四季山野、建筑摄影、产品作品集>
-- 图片目录：<例如：incoming/seasonal/；如果图片已经在 incoming/，先扫描它>
+- 图片目录：<例如 incoming/seasonal/ 放用户提供的原图，或 generated/seasonal/ 放 AI 生成原图；先扫描对应目录>
 - 网站标题：<可留空，由你根据主题提出 2 个候选>
 - 网站语言：<zh-CN / en / 其他>
 - 栏目要求：<可留空；请根据图片内容建议栏目>
@@ -25,10 +25,10 @@
 3. 如果缺少的信息不会阻塞构建，可以根据文件名和可见内容提出合理草案，并在最终报告中标记“待确认”；如果缺少图片版权、目标账号或明确的外部发布授权，必须先停下来提问。
 
 【要完成的工作】
-1. 将原图保留在 incoming/，不要把原图复制到 public/ 或 dist/。
+1. 用户提供的原图保留在 incoming/，AI 生成的原图保留在 generated/，不要把原图复制到 public/ 或 dist/。
 2. 根据主题和图片内容规划栏目，更新 content/collections.yml。
 3. 更新 content/site.yml：标题、描述、语言、下载/分享开关、布局批次、缩略图和大图宽度、AVIF/WebP/JPEG 质量。
-4. 更新 content/images.yml：为每张图片填写准确的 source、collection、非空 alt 和可验证的 caption。source 必须与 incoming/ 下的实际相对路径完全一致。
+4. 更新 content/images.yml：为每张图片填写准确的 source、collection、非空 alt 和可验证的 caption。source 必须与 incoming/ 或 generated/ 下的实际相对路径完全一致。
 5. 如果提供了 Umami 网站 ID，配置 PUBLIC_UMAMI_SCRIPT_URL、PUBLIC_UMAMI_WEBSITE_ID 和 PUBLIC_UMAMI_DOMAINS；不要提交 .env、token、密码或其他 secret。没有完整配置时保持统计关闭。
 6. 不要手工编辑 public/media/、src/data/manifest.json 或其他 ingest 生成物。
 

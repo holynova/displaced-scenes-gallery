@@ -1,9 +1,9 @@
 {
   "name": "displaced-scenes-gallery",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": false,
   "type": "module",
-  "description": "把不属于此处的物件放进安静而辽阔的场景，组成一百一十幅竖屏超现实图像，含十幅寺院意象。",
+  "description": "把错位物件嵌入细节饱满的日常与自然场景，组成二百一十幅竖屏超现实图像，荒诞而真实。",
   "repository": {
     "type": "git",
     "url": "https://github.com/holynova/displaced-scenes-gallery.git"
