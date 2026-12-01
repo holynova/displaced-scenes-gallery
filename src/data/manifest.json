@@ -13815,6 +13815,1366 @@
           ]
         }
       }
+    },
+    {
+      "id": "image-寺院空旷-01-大殿里的自动售货机",
+      "slug": "寺院空旷-01-大殿里的自动售货机",
+      "source": "寺院空旷-01-大殿里的自动售货机.png",
+      "sourceHash": "ce9a07755db40654acd01bb5af5a298bae55da588a1ded61c8b32f27e0a0c0b2",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：大殿里的自动售货机（寺院场景空旷版）",
+      "caption": "大殿里的自动售货机（寺院场景空旷版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIEAwAF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAfIGyJmWK2z1AjZ+KknU2yQJ/8QAHBAAAgICAwAAAAAAAAAAAAAAAAERIRJBAhAg/9oACAEBAAEFAvEd7xpogSvix24vcmVtkmRJJJ//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAaEAACAgMAAAAAAAAAAAAAAAABEDBxABFR/9oACAEBAAY/AoBrjGCmLh//xAAcEAADAAMBAQEAAAAAAAAAAAAAAREQITFBYZH/2gAIAQEAAT8haIQSwaIeB30aMmzo/SNTJTQX5DgQGiifhUV03s7HheD/2gAMAwEAAgADAAAAEI8OqEG//8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEQ/9oACAEDAQE/EEVN/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEQ/9oACAECAQE/EFRd/8QAIBABAAICAgEFAAAAAAAAAAAAAQARITFBUbEQYXGRof/aAAgBAQABPxDl5j3Z7WBhTLiOGqGUuvuZOpVhxdEHvU+ViIOJaMDV2PEyQ/XTTKayygrojKVdLk0wQtOngmFSAAdQDAByRljBeooCOm5dzFXuWvo//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-480.avif",
+              "format": "avif",
+              "bytes": 16418
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-768.avif",
+              "format": "avif",
+              "bytes": 39580
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 67353
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-480.webp",
+              "format": "webp",
+              "bytes": 19370
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-768.webp",
+              "format": "webp",
+              "bytes": 46060
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 76746
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 34841
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 85053
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 145611
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/detail-960.avif",
+              "format": "avif",
+              "bytes": 59819
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/detail-1024.avif",
+              "format": "avif",
+              "bytes": 67353
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/detail-960.webp",
+              "format": "webp",
+              "bytes": 66888
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/detail-1024.webp",
+              "format": "webp",
+              "bytes": 76746
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 128496
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-01-大殿里的自动售货机/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 145611
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院空旷-02-空院里的电话亭",
+      "slug": "寺院空旷-02-空院里的电话亭",
+      "source": "寺院空旷-02-空院里的电话亭.png",
+      "sourceHash": "48226785fa53b0226e19e96fce98caa3197409075646c436610213327b56e2be",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：空院里的电话亭（寺院场景空旷版）",
+      "caption": "空院里的电话亭（寺院场景空旷版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAwECBQAE/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAcnWHSheIlzkoxSr1Tz2KRYOD//EABwQAAICAwEBAAAAAAAAAAAAAAABAhEDEBIhIP/aAAgBAQABBQIx521rBCLdpHZlyeRfJ0zpkpXpUeDrVl/Nn//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABsQAAEFAQEAAAAAAAAAAAAAAAEAAhARMSAw/9oACAEBAAY/AlRbZkl00OsWLPH/xAAdEAACAgIDAQAAAAAAAAAAAAAAARFREEEhYXEx/9oACAEBAAE/IULDFyxApBONCThQvDqisWOvyTbErZK+CY3YeYlAnkbJOScP/9oADAMBAAIAAwAAABC9ibucf//EABgRAAMBAQAAAAAAAAAAAAAAAAABESEQ/9oACAEDAQE/EIYPWTv/xAAXEQADAQAAAAAAAAAAAAAAAAAAAREg/9oACAECAQE/ECsWP//EACAQAQADAAICAgMAAAAAAAAAAAEAESExQWFxUZGh0eH/2gAIAQEAAT8QuNkHAAO18sC4TTxJS4VvZVQDofqUHV9tRE4U1Zb/ACFXiox4ioil2fewUcr3Gapo7GUgT5VLRwfUUWfhgGsz8TjpHrxFLReQaacRqVTLVuM//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-480.avif",
+              "format": "avif",
+              "bytes": 22745
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-768.avif",
+              "format": "avif",
+              "bytes": 55387
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 90240
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-480.webp",
+              "format": "webp",
+              "bytes": 29912
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-768.webp",
+              "format": "webp",
+              "bytes": 71956
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 117870
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 41061
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 101127
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-02-空院里的电话亭/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 170278
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-02-空院里的电话亭/detail-960.avif",
+              "format": "avif",
+              "bytes": 81093
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-02-空院里的电话亭/detail-1024.avif",
+              "format": "avif",
+              "bytes": 90240
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-02-空院里的电话亭/detail-960.webp",
+              "format": "webp",
+              "bytes": 104234
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-02-空院里的电话亭/detail-1024.webp",
+              "format": "webp",
+              "bytes": 117870
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-02-空院里的电话亭/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 152083
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-02-空院里的电话亭/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 170278
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院空旷-03-经堂里的行李安检机",
+      "slug": "寺院空旷-03-经堂里的行李安检机",
+      "source": "寺院空旷-03-经堂里的行李安检机.png",
+      "sourceHash": "95088cf22f62632ca22a07f051816f65f13a2e342d616aeb64b42021194c9110",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：经堂里的行李安检机（寺院场景空旷版）",
+      "caption": "经堂里的行李安检机（寺院场景空旷版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIDBAAF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAfMnphKrhjZjvOVKrQ1zMoAHH//EAB0QAAICAgMBAAAAAAAAAAAAAAABAhEQEiEiMTL/2gAIAQEAAQUCZWZxrL+X2H6iuLJctIfmkUOsMc2bFln/xAAWEQADAAAAAAAAAAAAAAAAAAABECD/2gAIAQMBAT8BRj//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAcEAABAwUAAAAAAAAAAAAAAACBABAgAREwMXH/2gAIAQEABj8ChaAcqnHK1g//xAAgEAADAAEEAgMAAAAAAAAAAAAAAREhEDFBgVFhkaHw/9oACAEBAAE/Id9K8EFhUp5YO9Ey9MnPlrPkWBB/QMMPynDJb6B9BMoviKGFsQ12Ubjoeh//2gAMAwEAAgADAAAAEGZIir+//8QAFxEAAwEAAAAAAAAAAAAAAAAAAAEQMf/aAAgBAwEBPxBihZf/xAAWEQEBAQAAAAAAAAAAAAAAAAABEAD/2gAIAQIBAT8QIZv/xAAfEAEAAwACAgMBAAAAAAAAAAABABEhMUFRYYGhsZH/2gAIAQEAAT8QFsFWXXiCbqLOkjvf88st7aKX1vETW18QFaF+ZQHFB9TTXsXTiKw5suWUN7fwmLWhjJTY1wUk4j1/IjrKAF8zYyWUEC0TXuOjXV+pfO6O4vKppzGxz3P/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-480.avif",
+              "format": "avif",
+              "bytes": 20676
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-768.avif",
+              "format": "avif",
+              "bytes": 48477
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 81070
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-480.webp",
+              "format": "webp",
+              "bytes": 29514
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-768.webp",
+              "format": "webp",
+              "bytes": 66252
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 106388
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 47679
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 113971
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 194089
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/detail-960.avif",
+              "format": "avif",
+              "bytes": 71715
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/detail-1024.avif",
+              "format": "avif",
+              "bytes": 81070
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/detail-960.webp",
+              "format": "webp",
+              "bytes": 95502
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/detail-1024.webp",
+              "format": "webp",
+              "bytes": 106388
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 171544
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-03-经堂里的行李安检机/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 194089
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院空旷-04-山门下的地铁闸机",
+      "slug": "寺院空旷-04-山门下的地铁闸机",
+      "source": "寺院空旷-04-山门下的地铁闸机.png",
+      "sourceHash": "9e372606187bec4e0a2c99bde4ea56ed205a13df21c65ed1733d25c3c9491c1d",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：山门下的地铁闸机（寺院场景空旷版）",
+      "caption": "山门下的地铁闸机（寺院场景空旷版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwUAAQIE/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAZaqxpSyGnqVubRPEx1n5iBQzMf/xAAgEAACAQMEAwAAAAAAAAAAAAAAAQMEERIQFCIxAiFB/9oACAEBAAEFAnUctybkVRzsWLFhL0ooxxRj6XSkLrReK0+YoTMjIyP/xAAWEQEBAQAAAAAAAAAAAAAAAAABEAD/2gAIAQMBAT8Bji//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAeEAACAQMFAAAAAAAAAAAAAAAAARECEDIgMDFCkf/aAAgBAQAGPwKU/Tmk6kvSjFGKGK72f//EAB0QAQACAgMBAQAAAAAAAAAAAAEAESExQWFxkSD/2gAIAQEAAT8hBrwqqhSJR3BAZXc2oSqogqnonolglntBFHziCn5wYO5sdy7iLbajr1KFcS8bl3kxrTh/CMf/2gAMAwEAAgADAAAAEOeUeSS//8QAFhEBAQEAAAAAAAAAAAAAAAAAEQAg/9oACAEDAQE/ECMn/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAEREP/aAAgBAgEBPxClEPf/xAAgEAEAAgEEAgMAAAAAAAAAAAABABEhMUFRcRCRgfDx/9oACAEBAAE/EOeqEneINHJVLsg0sCrXbBBl0dPnMVYTuH7J9jFm67lA5zhKiObMXZLijKSbYwJUa3QSL6Qa07MLfTRqgTdo2EK4L0QYa1ZwStF3C/AGIDXxf//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-480.avif",
+              "format": "avif",
+              "bytes": 17563
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-768.avif",
+              "format": "avif",
+              "bytes": 41884
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 74130
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-480.webp",
+              "format": "webp",
+              "bytes": 23262
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-768.webp",
+              "format": "webp",
+              "bytes": 59734
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 104160
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 36701
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 90722
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 158318
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/detail-960.avif",
+              "format": "avif",
+              "bytes": 64595
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/detail-1024.avif",
+              "format": "avif",
+              "bytes": 74130
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/detail-960.webp",
+              "format": "webp",
+              "bytes": 89038
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/detail-1024.webp",
+              "format": "webp",
+              "bytes": 104160
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 139010
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-04-山门下的地铁闸机/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 158318
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院空旷-05-钟楼里的停车咪表",
+      "slug": "寺院空旷-05-钟楼里的停车咪表",
+      "source": "寺院空旷-05-钟楼里的停车咪表.png",
+      "sourceHash": "ec5623c761a3a712bbcb076ab07428c62b538acaf37c6535f5a29a816245428a",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：钟楼里的停车咪表（寺院场景空旷版）",
+      "caption": "钟楼里的停车咪表（寺院场景空旷版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAgMEAQAF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAfKFoyhrBGhW2IdumphI2KQXx//EAB8QAAICAgEFAAAAAAAAAAAAAAECABEDISIQEjEyM//aAAgBAQABBQI+er+wjDUYcgprtIFaNVjcKmRwUPyMB1em5JcuXLn/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAcEAACAgIDAAAAAAAAAAAAAAAAARAxESAhMGH/2gAIAQEABj8C6aZThCTLMenE41//xAAeEAADAQACAgMAAAAAAAAAAAAAAREhMUFhoSBRcf/aAAgBAQABPyHMiXganQuhPUUzMnDHOo5ORjD/ACh7q/tvgbpXHLKPB3b6GUaO6Wh/wLKrShMPxGDCVvwHE//aAAwDAQACAAMAAAAQAc2AfH//xAAWEQEBAQAAAAAAAAAAAAAAAAABABD/2gAIAQMBAT8QYmN//8QAFhEBAQEAAAAAAAAAAAAAAAAAARAA/9oACAECAQE/EIZv/8QAHxABAAIDAAEFAAAAAAAAAAAAAQARITFBUWFxgZGx/9oACAEBAAE/EDb5BLGouUxsPHI+QcRxWtuJo3aZcaMN/sIjEBTGtR+iugahClHAYI9RKmN6lauunpAAQCp2C+VVHzFNFk7zFqKHWYSvuW6exgSQ11SkDUrUKUn/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-480.avif",
+              "format": "avif",
+              "bytes": 19259
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-768.avif",
+              "format": "avif",
+              "bytes": 44002
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 72589
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-480.webp",
+              "format": "webp",
+              "bytes": 24832
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-768.webp",
+              "format": "webp",
+              "bytes": 54804
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 90182
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 41577
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 97775
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 162838
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/detail-960.avif",
+              "format": "avif",
+              "bytes": 65046
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/detail-1024.avif",
+              "format": "avif",
+              "bytes": 72589
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/detail-960.webp",
+              "format": "webp",
+              "bytes": 79588
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/detail-1024.webp",
+              "format": "webp",
+              "bytes": 90182
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 145554
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院空旷-05-钟楼里的停车咪表/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 162838
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院重做-01-大殿里的地铁扶梯",
+      "slug": "寺院重做-01-大殿里的地铁扶梯",
+      "source": "寺院重做-01-大殿里的地铁扶梯.png",
+      "sourceHash": "8b39b904137662d08d025a357baf7e525568b79c384102f1f14d1de13fdffe21",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：大殿里的地铁扶梯（寺院场景重做版）",
+      "caption": "大殿里的地铁扶梯（寺院场景重做版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAgABAwQF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAfKLMpU0LpXLWmasCtGHSIf/xAAeEAACAgICAwAAAAAAAAAAAAABAgARITEQEiAyQv/aAAgBAQABBQI+DSs1CI3AGG9G38pptPsnsoxHsqTcDUsOZ//EABYRAQEBAAAAAAAAAAAAAAAAAAEQIP/aAAgBAwEBPwFjj//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABgQAAIDAAAAAAAAAAAAAAAAAAEgABAR/9oACAEBAAY/AggQQoYV2sv/xAAgEAADAQABAwUAAAAAAAAAAAAAAREhMRBBsVFhcZGh/9oACAEBAAE/Ic0OGdhrgX8Gp6II8QlrlhF5sQ+PgeMGUPoaR6o8Izg7ltwIz7K0d4ihjRMylP/aAAwDAQACAAMAAAAQhy2Zp0//xAAXEQEBAQEAAAAAAAAAAAAAAAAAARAx/9oACAEDAQE/ECOkXP/EABYRAQEBAAAAAAAAAAAAAAAAAAEQIP/aAAgBAgEBPxAhj//EACEQAQACAgICAgMAAAAAAAAAAAEAESExQVFhcYGxkaHw/9oACAEBAAE/ELL3TNm4CdvxG4NAES/63MjhlhRA6l8rwfuE+I+5Wg0PxcpmtKXGALJV6mIp19QW2FQCvMtVyuHmPaMCOOmJOpT6hyubREtXeyyWnM+A9QUNiG2VIC1waR5ja9TGCf/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-480.avif",
+              "format": "avif",
+              "bytes": 22473
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-768.avif",
+              "format": "avif",
+              "bytes": 53288
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 87772
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-480.webp",
+              "format": "webp",
+              "bytes": 28628
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-768.webp",
+              "format": "webp",
+              "bytes": 66846
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 108418
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 45899
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 108581
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 184537
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/detail-960.avif",
+              "format": "avif",
+              "bytes": 78285
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/detail-1024.avif",
+              "format": "avif",
+              "bytes": 87772
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/detail-960.webp",
+              "format": "webp",
+              "bytes": 95590
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/detail-1024.webp",
+              "format": "webp",
+              "bytes": 108418
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 163399
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-01-大殿里的地铁扶梯/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 184537
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院重做-02-斋堂里的加油泵",
+      "slug": "寺院重做-02-斋堂里的加油泵",
+      "source": "寺院重做-02-斋堂里的加油泵.png",
+      "sourceHash": "b1d55309aad9c6df28ac81d2f3c20b053b6a82bf3fba8534da10d1d9d2730d96",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：斋堂里的加油泵（寺院场景重做版）",
+      "caption": "斋堂里的加油泵（寺院场景重做版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIEAwAF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/2gAMAwEAAhADEAAAAfMSnEcyTV2RYZ+cRSEVmTiX/8QAHRAAAQQDAQEAAAAAAAAAAAAAAAECERIQITFBA//aAAgBAQABBQJ2U69pUgRN/WL6F77FilWtQSJg8HDtlsK5Y//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABwQAAEEAwEAAAAAAAAAAAAAAAEAECAhEUFxgf/aAAgBAQAGPwKBxoQPAqfxjGlT0v/EAB8QAQACAgICAwAAAAAAAAAAAAEAESExQVFhgRChwf/aAAgBAQABPyH8Ex5npmuFbFAYYJ5m3wGsmIGBtiK01zCbbdCIRx1uWZV7ZwT7jS0K6luwExcHgS+WD3FO5cCB1P/aAAwDAQACAAMAAAAQN8inJv8A/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAEQMf/aAAgBAwEBPxCLR6Kf/8QAFhEAAwAAAAAAAAAAAAAAAAAAARAg/9oACAECAQE/EEY//8QAHhABAAMBAAIDAQAAAAAAAAAAAQARITFRYUFxsYH/2gAIAQEAAT8QN1RQs1OORikAYD/ZagxOxoTxIq24oRaxq+dmKlbfCRhOGh+yY8L+Eq4d38m0VcRrZlQmLbFQUfEA2WvCi4ObdO6CaCCWX9ZdZj0y2sK9xla+wenuYKQb0kS2X+zD3JSh+Q7P/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-480.avif",
+              "format": "avif",
+              "bytes": 25494
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-768.avif",
+              "format": "avif",
+              "bytes": 54896
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 83692
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-480.webp",
+              "format": "webp",
+              "bytes": 33432
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-768.webp",
+              "format": "webp",
+              "bytes": 68588
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 101902
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 51263
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 113933
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 181680
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/detail-960.avif",
+              "format": "avif",
+              "bytes": 75661
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/detail-1024.avif",
+              "format": "avif",
+              "bytes": 83692
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/detail-960.webp",
+              "format": "webp",
+              "bytes": 94414
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/detail-1024.webp",
+              "format": "webp",
+              "bytes": 101902
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 163843
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-02-斋堂里的加油泵/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 181680
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院重做-03-藏经阁里的泳道",
+      "slug": "寺院重做-03-藏经阁里的泳道",
+      "source": "寺院重做-03-藏经阁里的泳道.png",
+      "sourceHash": "625cb59232a1f1891be460db78a31b50eab1849f77105f6d9a7470fd306acbce",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：藏经阁里的泳道（寺院场景重做版）",
+      "caption": "藏经阁里的泳道（寺院场景重做版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAwIEAQD/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQP/2gAMAwEAAhADEAAAAcJac8vKqyjRTPxiGUbucx6K/8QAHhAAAgICAgMAAAAAAAAAAAAAAAECESExEBIiMkL/2gAIAQEAAQUCnvllZq5P1+rLGblWGhkXQx4J6VHZU8qS8f/EABkRAAIDAQAAAAAAAAAAAAAAAAABAhEhEP/aAAgBAwEBPwHjwWk7ZC0f/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEg/9oACAECAQE/AcRX/8QAGxAAAgIDAQAAAAAAAAAAAAAAARAAESAhMDH/2gAIAQEABj8CXipgQYDhsu5//8QAHxABAAIBBQADAAAAAAAAAAAAAQARITFBUWFxgZGx/9oACAEBAAE/ITY+YPRLzolOOJZ9swEF7sflY/pEB3KcTZKbVwJjrMGYUI6a+5mqt+TINak2bvMoso3iyBJyCyUWOrP/2gAMAwEAAgADAAAAEDZWEI3P/8QAGBEBAQEBAQAAAAAAAAAAAAAAAREAEDH/2gAIAQMBAT8QeOK5RTWQN4E3/8QAGBEBAQEBAQAAAAAAAAAAAAAAAQARECH/2gAIAQIBAT8Q4esmNkLDf//EAB8QAQEAAwACAwEBAAAAAAAAAAERACExQVFhcZGh4f/aAAgBAQABPxBAnvb8zYbn5xoGx1ckJ9A/caAKKrOTBcmpPWKtB0jo/wAxdaFrOt94VacevrANLpGfGQAIa1fJ4x0U3TNmKKCFn3kVSgKiP9w0GyLzaGCXfZUyYCq30MAAQO+HGQngHGBAjswlCOkO/GWBknnIA9Q73j6EhJx1n//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-480.avif",
+              "format": "avif",
+              "bytes": 37348
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-768.avif",
+              "format": "avif",
+              "bytes": 81892
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 128879
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-480.webp",
+              "format": "webp",
+              "bytes": 56200
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-768.webp",
+              "format": "webp",
+              "bytes": 119982
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 181790
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 73113
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 169321
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 275415
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/detail-960.avif",
+              "format": "avif",
+              "bytes": 115573
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/detail-1024.avif",
+              "format": "avif",
+              "bytes": 128879
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/detail-960.webp",
+              "format": "webp",
+              "bytes": 163378
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/detail-1024.webp",
+              "format": "webp",
+              "bytes": 181790
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 246426
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-03-藏经阁里的泳道/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 275415
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院重做-04-钟楼里的行李转盘",
+      "slug": "寺院重做-04-钟楼里的行李转盘",
+      "source": "寺院重做-04-钟楼里的行李转盘.png",
+      "sourceHash": "a0e9a6505e7b3499e60a34f9694f048254ef74154ad2689237a2fe83da8d4448",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：钟楼里的行李转盘（寺院场景重做版）",
+      "caption": "钟楼里的行李转盘（寺院场景重做版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAgMAAQQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAHlSMzV0wKbegIRTYagAqBWlZ//xAAdEAEBAQEAAQUAAAAAAAAAAAABAAIRAxIgISMx/9oACAEBAAEFAvbgtETh9I8l7GW79WMsjP55OTrlr5GNXbpKX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EACAQAAIBAQkAAAAAAAAAAAAAAAARIQECECAiMDEyQWH/2gAIAQEABj8C0GoIJNhVPBdX5bdTkyMP/8QAHhABAAMAAgMBAQAAAAAAAAAAAQARITFRQWFxEJH/2gAIAQEAAT8h85C7lP5ssVSVOE5bBaztGAC/bG4K9ygNqjuGxecR89EhDxE+1XkgZ/iiOWr6g8WrtnslJ8Jqyf/aAAwDAQACAAMAAAAQTY++gU//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/EF//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/EF//xAAeEAEAAwACAwEBAAAAAAAAAAABABEhMVFBYXHB4f/aAAgBAQABPxCjGu2EC1ae4oupb3A2nHwxAAGPnuUwINEMWjwksgGWQKcW7Xv5DL8ls56hTjHBdMVbk43UQqzPdu9Q4YULuRttLL7qU6qrX18hagYywPnc3QHm/wCZtkBZPC7puErKpL/N+5YCkMbV6qf/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-480.avif",
+              "format": "avif",
+              "bytes": 32350
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-768.avif",
+              "format": "avif",
+              "bytes": 78023
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 127465
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-480.webp",
+              "format": "webp",
+              "bytes": 44512
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-768.webp",
+              "format": "webp",
+              "bytes": 107902
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 180196
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 58664
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 145215
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 246327
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/detail-960.avif",
+              "format": "avif",
+              "bytes": 114936
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/detail-1024.avif",
+              "format": "avif",
+              "bytes": 127465
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/detail-960.webp",
+              "format": "webp",
+              "bytes": 156858
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/detail-1024.webp",
+              "format": "webp",
+              "bytes": 180196
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 218792
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-04-钟楼里的行李转盘/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 246327
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-寺院重做-05-山门前的交通信号灯",
+      "slug": "寺院重做-05-山门前的交通信号灯",
+      "source": "寺院重做-05-山门前的交通信号灯.png",
+      "sourceHash": "8ffde73d1f9cf2e2388a9edefe59ed6c6ba1073b7f9ecc4f1bb309e4e77f507e",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "错置之境系列寺院意象作品：山门前的交通信号灯（寺院场景重做版）",
+      "caption": "山门前的交通信号灯（寺院场景重做版）",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwQAAgUB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAbExobMxoEt1iADdULmExVBNKH//xAAdEAACAQUBAQAAAAAAAAAAAAABAgADERIhIjEj/9oACAEBAAEFAs+jUaCq0FU5dCXaXadGMbxaVw9LlWtH8pg4MPknhGlU44nBV1FOieZ//8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFhEAAwAAAAAAAAAAAAAAAAAAARAg/9oACAECAQE/AUI//8QAIRAAAQMDBAMAAAAAAAAAAAAAAAERMRASISAiMqFBcYH/2gAIAQEABj8CS3Jw7OHZvwh5JUlTD0dy5/lUF9VkkbT/AP/EACAQAAMAAgEFAQEAAAAAAAAAAAABESExYRBBUXHxgZH/2gAIAQEAAT8hrBhbTxSOKAio6wFHaX0tjbI3/R9g+wJujM/ZNh64Hfvwg3vwJXe/B3zEljyKpsbmJw2cG8FdEmisGhvpYROn/9oADAMBAAIAAwAAABDJZP8AhI//xAAZEQACAwEAAAAAAAAAAAAAAAAAAREhMRD/2gAIAQMBAT8QggdYK94j/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAERITH/2gAIAQIBAT8QtbSc4hL/xAAhEAEBAAICAQQDAAAAAAAAAAABEQAhMUFRYXGxwYGR4f/aAAgBAQABPxAJI9CUveY+mESm1w8kAK7X9Y4gIGMPuGJB09WE/uZU+5hBM6FhhZ6VnzhU8Lo8ZFmU9J+f5m4m6Mr4yUg1eZ5ykah4aOd3OwHcOOM6rVlnGELSOYYAQBGKuNrY3hGeMBhF6ecgARwGKWZYAoTeC1uf/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-480.avif",
+              "format": "avif",
+              "bytes": 41366
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-768.avif",
+              "format": "avif",
+              "bytes": 97413
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 153763
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-480.webp",
+              "format": "webp",
+              "bytes": 66180
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-768.webp",
+              "format": "webp",
+              "bytes": 153328
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 250976
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 72833
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 178761
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 296355
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/detail-960.avif",
+              "format": "avif",
+              "bytes": 139791
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/detail-1024.avif",
+              "format": "avif",
+              "bytes": 153763
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/detail-960.webp",
+              "format": "webp",
+              "bytes": 218890
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/detail-1024.webp",
+              "format": "webp",
+              "bytes": 250976
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 264281
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/寺院重做-05-山门前的交通信号灯/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 296355
+            }
+          ]
+        }
+      }
     }
   ]
 }
