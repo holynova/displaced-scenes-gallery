@@ -1,12 +1,22 @@
 # 错置之境
 
-把不属于此处的物件放进安静而辽阔的场景，组成一百一十幅竖屏超现实图像，含十幅寺院意象。
+把不属于此处的物件放进安静而辽阔的场景，组成 110 幅竖屏超现实图像，含 10 幅寺院意象。
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · English
 
-![Collection preview](./incoming/01-%E6%B7%B1%E6%B0%B4%E5%8C%BA%E7%9A%84%E6%97%A9%E9%A4%90.png)
+[Live gallery](https://displaced-scenes-gallery.xiaosang.cc/) · [Source repository](https://github.com/holynova/displaced-scenes-gallery)
 
-This repository contains 110 artworks, including 10 temple scenes. The site provides responsive image cards, collection filters, batched loading, a keyboard/touch lightbox, and on-demand downloads. Originals stay in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
+![错置之境 live gallery preview](./assets/readme-preview.png)
+
+## Open on your phone
+
+Scan the QR code to visit the live gallery.
+
+![QR code for 错置之境](./assets/qr.png)
+
+## What's inside
+
+This collection contains 110 artworks. 110 portrait surreal scenes placing misplaced objects in quiet, expansive settings, including 10 temple scenes. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. Original images are stored in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
 
 ## Run locally
 
@@ -16,6 +26,8 @@ pnpm run build
 pnpm run preview
 ```
 
-After updating images, edit `content/images.yml`, then run `pnpm run ingest` and `pnpm run validate`. `public/media/` and `src/data/` are generated. This repository has no automatic hosting or portfolio registration.
+After changing the collection, update `content/images.yml`, then run `pnpm run ingest` and `pnpm run validate`. `public/media/` and `src/data/` are generated build inputs and outputs; do not edit them by hand.
 
-The gallery code is adapted from the [MIT-licensed Image Gallery Template](https://github.com/holynova/image-gallery-template); that license applies only to the reused code. Artwork is not licensed for reuse. Please get permission from the rights holder before redistribution.
+## License
+
+The gallery code is adapted from the [MIT-licensed Image Gallery Template](https://github.com/holynova/image-gallery-template); that license applies only to the reused code. The artwork is not licensed for reuse. Please obtain permission from the rights holder before copying or redistributing it.
