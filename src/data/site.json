@@ -1,0 +1,33 @@
+{
+  "title": "错置之境",
+  "description": "把不属于此处的物件放进安静而辽阔的场景，组成一百幅竖屏超现实图像。",
+  "language": "zh-CN",
+  "features": {
+    "download": true,
+    "share": true
+  },
+  "layout": {
+    "mode": "grid",
+    "batchSize": 24,
+    "maxOutputBytes": 1200000000,
+    "thumbWidths": [
+      480,
+      768
+    ],
+    "detailWidths": [
+      960,
+      1440,
+      1920,
+      2560
+    ],
+    "quality": {
+      "avif": 55,
+      "webp": 78,
+      "jpeg": 84
+    }
+  },
+  "analytics": {
+    "enabled": false,
+    "provider": "umami"
+  }
+}

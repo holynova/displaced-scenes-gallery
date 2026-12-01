@@ -1,0 +1,39 @@
+{
+  "name": "displaced-scenes-gallery",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "把不属于此处的物件放进安静而辽阔的场景，组成一百幅竖屏超现实图像。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/holynova/displaced-scenes-gallery.git"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "images": "npm run ingest",
+    "ingest": "tsx scripts/ingest.ts",
+    "validate": "tsx scripts/validate.ts",
+    "check": "astro check",
+    "test": "vitest run",
+    "build": "pnpm run ingest && pnpm run validate && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.3.3",
+    "js-yaml": "^4.1.0",
+    "sharp": "^0.35.4",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  },
+  "packageManager": "pnpm@10.4.1"
+}
