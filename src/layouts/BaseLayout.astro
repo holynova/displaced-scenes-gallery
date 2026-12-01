@@ -7,9 +7,9 @@ type Props = {
 };
 
 const { site } = Astro.props;
-const umamiScriptUrl = import.meta.env.PUBLIC_UMAMI_SCRIPT_URL?.trim();
-const umamiWebsiteId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID?.trim();
-const umamiDomains = import.meta.env.PUBLIC_UMAMI_DOMAINS?.trim();
+const umamiScriptUrl = import.meta.env.PUBLIC_UMAMI_SCRIPT_URL?.trim() || 'https://cloud.umami.is/script.js';
+const umamiWebsiteId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID?.trim() || 'e01c9f78-4607-4e60-b01c-77c8190b12b4';
+const umamiDomains = import.meta.env.PUBLIC_UMAMI_DOMAINS?.trim() || (import.meta.env.SITE ? new URL(import.meta.env.SITE).hostname : undefined);
 const analyticsReady = site.analytics.enabled && site.analytics.provider === 'umami' && Boolean(umamiScriptUrl && umamiWebsiteId);
 ---
 <!doctype html>

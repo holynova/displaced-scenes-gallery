@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import packageJson from '../../package.json';
 import GalleryCard from '../components/GalleryCard.astro';
 import { CollectionsConfigSchema, ManifestSchema, SiteConfigSchema } from '../lib/schema';
 import siteData from '../data/site.json';
@@ -84,7 +85,7 @@ const configJson = JSON.stringify({
     </dialog>
 
     <footer class="site-footer">
-      <span>错置之境</span>
+      <span>{site.title} · v{packageJson.version}</span>
       <a href="https://github.com/holynova/displaced-scenes-gallery" target="_blank" rel="noopener noreferrer">查看 GitHub 源码 →</a>
     </footer>
 

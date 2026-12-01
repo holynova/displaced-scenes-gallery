@@ -1,6 +1,6 @@
 {
   "name": "displaced-scenes-gallery",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "把不属于此处的物件放进安静而辽阔的场景，组成一百一十幅竖屏超现实图像，含十幅寺院意象。",

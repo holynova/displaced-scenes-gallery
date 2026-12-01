@@ -7,7 +7,7 @@ const base = configuredBasePath ?? (isGitHubPagesBuild && repositoryName ? `/${r
 
 export default defineConfig({
   output: 'static',
-  site: process.env.PUBLIC_SITE_URL,
+  site: process.env.PUBLIC_SITE_URL ?? 'https://displaced-scenes-gallery.xiaosang.cc/',
   base,
   build: {
     format: 'directory',
