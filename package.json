@@ -1,9 +1,9 @@
 {
   "name": "displaced-scenes-gallery",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": false,
   "type": "module",
-  "description": "把错位物件嵌入细节饱满的日常与自然场景，组成二百一十幅竖屏超现实图像，荒诞而真实。",
+  "description": "310 vertical surreal images built around unexpected encounters between everyday objects and natural settings, including 100 minimalist works and 30 glowing dusk or night scenes.",
   "repository": {
     "type": "git",
     "url": "https://github.com/holynova/displaced-scenes-gallery.git"

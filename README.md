@@ -1,6 +1,6 @@
 # 错置之境
 
-把错位物件嵌入细节饱满的日常与自然场景，组成 210 幅竖屏超现实图像，荒诞而真实，含 10 幅寺院意象。
+A collection of 310 vertical surreal images where everyday objects meet unexpected natural and architectural settings. The newest 100 use minimalist compositions, including 30 dusk and night scenes with warm light spilling into cool surroundings; the full collection also includes 10 temple-inspired scenes.
 
 [简体中文](README.zh-CN.md) · English
 
@@ -16,7 +16,7 @@ Scan the QR code to visit the live gallery.
 
 ## What's inside
 
-This collection contains 210 artworks. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. User-provided originals are stored in `incoming/`, while AI-generated originals for this series are stored in `generated/`; Sharp creates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
+This collection contains 310 artworks. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. User-provided originals are stored in `incoming/`, while AI-generated originals for this series are stored in `generated/`; Sharp creates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
 
 ## Run locally
 
