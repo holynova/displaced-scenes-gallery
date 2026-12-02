@@ -16,6 +16,7 @@
     "check": "astro check",
     "test": "vitest run",
     "build": "pnpm run ingest && pnpm run validate && astro build",
+    "deploy:cloudflare": "pnpm dlx wrangler@4.170.0 pages deploy dist",
     "preview": "astro preview"
   },
   "dependencies": {

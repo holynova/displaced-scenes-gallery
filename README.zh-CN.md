@@ -26,6 +26,13 @@ pnpm run preview
 
 更新作品后调整 `content/images.yml`，再运行 `pnpm run ingest` 和 `pnpm run validate`。`public/media/` 与 `src/data/` 是自动生成目录，不要手工编辑。
 
+## 发布到 Cloudflare Pages
+
+```bash
+pnpm run build
+pnpm run deploy:cloudflare -- --project-name displaced-scenes-gallery --branch main
+```
+
 ## 许可
 
 图库程序源自 [Image Gallery Template](https://github.com/holynova/image-gallery-template)，其 MIT 许可仅适用于复用的程序代码。图片作品不附带开源复用许可；引用或再发布请先取得权利人许可。
