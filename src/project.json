@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "错置之境",
+  "alternateName": "Displaced Scenes",
+  "description": "310 幅竖屏超现实图像，把错位的日常物件藏进自然与城市景观。可对照细节丰富的场景与极简构图。",
+  "publisher": {
+    "@type": "Person",
+    "name": "holynova",
+    "url": "https://xiaosang.cc/"
+  },
+  "subjectOf": {
+    "@type": "WebPage",
+    "url": "https://xiaosang.cc/projects/displaced-scenes-gallery/"
+  },
+  "sameAs": "https://github.com/holynova/displaced-scenes-gallery"
+}
